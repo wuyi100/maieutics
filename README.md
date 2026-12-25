@@ -10,7 +10,7 @@
 - 中文名：**精神助产术**
 - 兼容名称：精神催产术、苏格拉底式精神助产术
 - 英文名：**Maieutics** / **Socratic Midwifery**
-- 当前状态：基础文档持续完善（v0.2）
+- 当前版本：v0.2（基础文档持续完善）
 - 适用平台：通用 Skill，优先适配 DeepSeek Harness、Claude Code、豆包
 - 反馈：GitHub Issues（https://github.com/wuyi100/maieutics/issues）
 - 许可证：[maieutics（精神助产术）非商业许可 v1.0](LICENSE)（可修改，须注明修改处；禁止未经授权商用）
@@ -128,7 +128,8 @@ git clone https://github.com/wuyi100/maieutics.git "$env:USERPROFILE\.claude\ski
 ├─ docs/
 │  ├─ 使用手册.md            # 详细步骤与示例
 │  ├─ 灵感与背景.md          # 问题成因、苏格拉底故事与参考来源
-│  └─ 注意事项.md            # 依赖、边界、效率规则、语音输入习惯
+│  ├─ 注意事项.md            # 依赖、边界、效率规则、语音输入习惯
+│  └─ 方案/                  # 历史版本 v0.1.0–v0.1.5 与当前 v0.2（见版本对照）
 ├─ templates/
 │  └─ 案例记录模板.md
 └─ cases/
@@ -141,6 +142,8 @@ git clone https://github.com/wuyi100/maieutics.git "$env:USERPROFILE\.claude\ski
 - [使用手册](docs/使用手册.md)
 - [灵感与背景](docs/灵感与背景.md)
 - [注意事项](docs/注意事项.md)
+- [当前方案 v0.2](docs/方案/精神助产术_方案_v0.2.md)
+- [版本对照](docs/方案/版本对照.md)
 - [案例记录模板](templates/案例记录模板.md)
 - [案例：简知](cases/简知.md)
 
