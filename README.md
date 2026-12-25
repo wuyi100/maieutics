@@ -133,7 +133,11 @@ git clone https://github.com/wuyi100/maieutics.git "$env:USERPROFILE\.claude\ski
 ├─ templates/
 │  └─ 案例记录模板.md
 └─ cases/
-   └─ 简知.md               # 全流程案例
+   ├─ 简知.md               # 全流程案例
+   ├─ 精神助产术.md          # 本 Skill 自身开发过程
+   └─ assets/               # 案例截图
+      ├─ maieutics-01-unresolved.png
+      └─ maieutics-02-round2.png
 ```
 
 ## 文档入口
@@ -146,6 +150,7 @@ git clone https://github.com/wuyi100/maieutics.git "$env:USERPROFILE\.claude\ski
 - [版本对照](docs/方案/版本对照.md)
 - [案例记录模板](templates/案例记录模板.md)
 - [案例：简知](cases/简知.md)
+- [案例：精神助产术 Skill 开发过程](cases/精神助产术.md)
 
 ## 参考来源
 
