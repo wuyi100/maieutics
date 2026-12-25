@@ -12,7 +12,7 @@
 - 英文名：**Maieutics** / **Socratic Midwifery**
 - 当前版本：v0.2（基础文档持续完善）
 - 适用平台：通用 Skill，优先适配 DeepSeek Harness、Claude Code、豆包
-- 反馈：GitHub Issues（https://github.com/wuyi100/maieutics/issues）
+- 反馈：GitHub Issues（https://github.com/wuyi100/maieutics/issues）QQ邮箱：2632441682@qq.com
 - 许可证：[maieutics（精神助产术）非商业许可 v1.0](LICENSE)（可修改，须注明修改处；禁止未经授权商用）
 
 ## 这是什么
